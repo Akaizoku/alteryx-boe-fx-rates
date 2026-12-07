@@ -1,0 +1,508 @@
+<?xml version="1.0"?>
+<AlteryxDocument yxmdVer="2026.4" RunE2="T">
+  <Nodes>
+    <Node ToolID="1">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="54" y="54" width="1200" height="60" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text />
+          <Font name="Inter" size="9.75" style="0" />
+          <TextColor name="Black" />
+          <FillColor name="White" />
+          <Shape shape="3" />
+          <Justification Justification="4" />
+          <BG_Image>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</BG_Image>
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="2">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="54" y="126" width="1200" height="40" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text>BoE Spot Rates — Example Workflow</Text>
+          <Font name="Inter" size="24" style="1" />
+          <TextColor r="30" g="30" b="30" />
+          <FillColor name="White" />
+          <Shape shape="3" />
+          <Justification Justification="3" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="3">
+      <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+        <Position x="54" y="174" width="1200" height="24" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Text>Demonstrates fetching live Bank of England GBP spot rates (with a 1:1 GBP lookup entry) and converting multi-currency amounts to GBP.</Text>
+          <Font name="Inter" size="9.75" style="0" />
+          <TextColor r="30" g="30" b="30" />
+          <FillColor name="White" />
+          <Shape shape="3" />
+          <Justification Justification="3" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+    </Node>
+    <Node ToolID="20">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="449" y="220" width="494" height="302" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Data processing</Caption>
+          <Style TextColor="#1e1e1e" FillColor="#f0f0f0" BorderColor="#1e1e1e" Transparency="25" Margin="24" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Data processing</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="21">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Join.Join">
+            <Position x="486" y="330" />
+          </GuiSettings>
+          <Properties>
+            <Configuration joinByRecordPos="False">
+              <JoinInfo connection="Left">
+                <Field field="Currency" />
+              </JoinInfo>
+              <JoinInfo connection="Right">
+                <Field field="Currency" />
+              </JoinInfo>
+              <SelectConfiguration>
+                <Configuration outputConnection="Join">
+                  <OrderChanged value="False" />
+                  <CommaDecimal value="False" />
+                  <SelectFields>
+                    <SelectField field="Left_InvoiceID" selected="True" input="Left_" />
+                    <SelectField field="Left_Currency" selected="True" input="Left_" />
+                    <SelectField field="Left_Amount" selected="True" input="Left_" />
+                    <SelectField field="Right_Date" selected="True" rename="RateDate" input="Right_" />
+                    <SelectField field="Right_Rate" selected="True" input="Right_" />
+                    <SelectField field="*Unknown" selected="False" />
+                  </SelectFields>
+                </Configuration>
+              </SelectConfiguration>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Join invoices with BoE spot rates</AnnotationText>
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxJoin" />
+        </Node>
+        <Node ToolID="22">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Formula.Formula">
+            <Position x="654" y="330" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <FormulaFields>
+                <FormulaField expression="Round([Amount] / [Rate], 0.01)" field="Amount_GBP" size="8" type="Double" enabled="true" />
+              </FormulaFields>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Convert invoice amount to GBP</AnnotationText>
+              <DefaultAnnotationText>Amount_GBP = Round([Amount] / [Rate], 0.01)</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxFormula" />
+        </Node>
+        <Node ToolID="32">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="474" y="269" width="12" height="12" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[ ]]></Text>
+              <Font name="Microsoft Sans Serif" size="8.25" style="0" />
+              <TextColor name="Black" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="33">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="906" y="486" width="12" height="12" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[ ]]></Text>
+              <Font name="Microsoft Sans Serif" size="8.25" style="0" />
+              <TextColor name="Black" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="38">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.Sort.Sort">
+            <Position x="822" y="330" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <SortInfo locale="1033">
+                <Field field="InvoiceID" order="Ascending" />
+              </SortInfo>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Sort invoices</AnnotationText>
+              <DefaultAnnotationText>InvoiceID - Ascending</DefaultAnnotationText>
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxSort" />
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="30">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="965" y="221" width="290" height="302" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Data output</Caption>
+          <Style TextColor="#1e1e1e" FillColor="#f0f0f0" BorderColor="#1e1e1e" Transparency="25" Margin="24" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Data output</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="31">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.BrowseV2.BrowseV2">
+            <Position x="1074" y="330" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <TempFile>C:\Alteryx\Temp\Engine_12532_0f08c0b387034fc7a0f3b9a7d98fea69_\Engine_12532_021fefb47e9e47dbb237c18de9676568~.yxdb</TempFile>
+              <TempFileDataProfiling />
+              <Layout>
+                <ViewMode>Single</ViewMode>
+                <ViewSize value="100" />
+                <View1>
+                  <DefaultTab>Profile</DefaultTab>
+                  <Hints>
+                    <Table />
+                  </Hints>
+                </View1>
+                <View2 />
+              </Layout>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Review GBP-converted invoices</AnnotationText>
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxBrowseV2" />
+        </Node>
+        <Node ToolID="34">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="990" y="270" width="12" height="12" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[ ]]></Text>
+              <Font name="Microsoft Sans Serif" size="8.25" style="0" />
+              <TextColor name="Black" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="35">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="1218" y="486" width="12" height="12" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[ ]]></Text>
+              <Font name="Microsoft Sans Serif" size="8.25" style="0" />
+              <TextColor name="Black" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+      </ChildNodes>
+    </Node>
+    <Node ToolID="10">
+      <GuiSettings Plugin="AlteryxGuiToolkit.ToolContainer.ToolContainer">
+        <Position x="53" y="221" width="374" height="302" />
+      </GuiSettings>
+      <Properties>
+        <Configuration>
+          <Caption>Data input</Caption>
+          <Style TextColor="#1e1e1e" FillColor="#f0f0f0" BorderColor="#1e1e1e" Transparency="25" Margin="25" />
+          <Disabled value="False" />
+          <Folded value="False" />
+        </Configuration>
+        <Annotation DisplayMode="0">
+          <Name />
+          <AnnotationText>Data input</AnnotationText>
+          <DefaultAnnotationText />
+          <Left value="False" />
+        </Annotation>
+      </Properties>
+      <ChildNodes>
+        <Node ToolID="11">
+          <GuiSettings Plugin="AlteryxBasePluginsGui.TextInput.TextInput">
+            <Position x="78" y="270" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <NumRows value="3" />
+              <Fields>
+                <Field name="InvoiceID" />
+                <Field name="Currency" />
+                <Field name="Amount" />
+              </Fields>
+              <Data>
+                <r>
+                  <c>INV-001</c>
+                  <c>EUR</c>
+                  <c>1200.00</c>
+                </r>
+                <r>
+                  <c>INV-002</c>
+                  <c>USD</c>
+                  <c>1500.00</c>
+                </r>
+                <r>
+                  <c>INV-003</c>
+                  <c>GBP</c>
+                  <c>850.00</c>
+                </r>
+              </Data>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Sample multi-currency invoices</AnnotationText>
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+          <EngineSettings EngineDll="AlteryxBasePluginsEngine.dll" EngineDllEntryPoint="AlteryxTextInput" />
+        </Node>
+        <Node ToolID="12">
+          <GuiSettings Plugin="BoE Spot Rates.yxmc">
+            <Position x="78" y="402" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Value name="Radio Button Daily">True</Value>
+              <Value name="Radio Button Period">False</Value>
+              <Value name="Date Start">2026-11-01</Value>
+              <Value name="Date End">2026-11-30</Value>
+              <Value name="Drop Down Rate">Daily</Value>
+              <Value name="Check Box Currency">False</Value>
+              <Value name="List Box Currency">"EUR","USD"</Value>
+              <Value name="Check Box GBP">True</Value>
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <AnnotationText>Fetch latest BoE GBP spot rates</AnnotationText>
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+            <Dependencies>
+              <Implicit />
+            </Dependencies>
+          </Properties>
+          <EngineSettings Macro="BoE_Spot_Rates_1_0_0\BoE Spot Rates.yxmc" />
+        </Node>
+        <Node ToolID="36">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="78" y="270" width="12" height="12" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[ ]]></Text>
+              <Font name="Microsoft Sans Serif" size="8.25" style="0" />
+              <TextColor name="Black" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="37">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="390" y="486" width="12" height="12" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text><![CDATA[ ]]></Text>
+              <Font name="Microsoft Sans Serif" size="8.25" style="0" />
+              <TextColor name="Black" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="4" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+        <Node ToolID="13">
+          <GuiSettings Plugin="AlteryxGuiToolkit.TextBox.TextBox">
+            <Position x="186" y="306" width="156" height="132" />
+          </GuiSettings>
+          <Properties>
+            <Configuration>
+              <Text>Open the BoE Spot Rates tool configuration to switch between Latest (daily) and Specific period, choose a Rate type (Daily, Month average, End month, etc.), filter specific currencies, or toggle the 1:1 GBP lookup entry.</Text>
+              <Font name="Inter" size="8.25" style="0" />
+              <TextColor r="30" g="30" b="30" />
+              <FillColor name="White" />
+              <Shape shape="3" />
+              <Justification Justification="3" />
+            </Configuration>
+            <Annotation DisplayMode="0">
+              <Name />
+              <DefaultAnnotationText />
+              <Left value="False" />
+            </Annotation>
+          </Properties>
+        </Node>
+      </ChildNodes>
+    </Node>
+  </Nodes>
+  <Connections>
+    <Connection>
+      <Origin ToolID="21" Connection="Join" />
+      <Destination ToolID="22" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="22" Connection="Output" />
+      <Destination ToolID="38" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="38" Connection="Output" />
+      <Destination ToolID="31" Connection="Input" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="11" Connection="Output" />
+      <Destination ToolID="21" Connection="Left" />
+    </Connection>
+    <Connection>
+      <Origin ToolID="12" Connection="Output" />
+      <Destination ToolID="21" Connection="Right" />
+    </Connection>
+  </Connections>
+  <Properties>
+    <Memory default="True" />
+    <GlobalRecordLimit value="0" />
+    <TempFiles default="True" />
+    <Annotation on="True" includeToolName="False" />
+    <ConvErrorLimit value="10" />
+    <ConvErrorLimit_Stop value="False" />
+    <CancelOnError value="False" />
+    <DisableBrowse value="False" />
+    <EnablePerformanceProfiling value="False" />
+    <RunWithE2 value="True" />
+    <DefaultTZ value="Local" />
+    <PredictiveToolsCodePage value="1252" />
+    <DisableAllOutput value="False" />
+    <ShowAllMacroMessages value="False" />
+    <ShowConnectionStatusIsOn value="True" />
+    <ShowConnectionStatusOnlyWhenRunning value="True" />
+    <ZoomLevel value="0" />
+    <LayoutType>Horizontal</LayoutType>
+    <IsTemplate value="False" />
+    <MetaInfo>
+      <NameIsFileName value="True" />
+      <Name>BoE Spot Rates Example Workflow</Name>
+      <Description>Example workflow demonstrating the BoE Spot Rates macro to fetch latest GBP exchange rates and convert multi-currency invoices to GBP.</Description>
+      <RootToolName />
+      <ToolVersion />
+      <ToolInDb value="False" />
+      <CategoryName />
+      <SearchTags />
+      <Author>Florian CARRIER</Author>
+      <Company>Alteryx</Company>
+      <Copyright>2026</Copyright>
+      <DescriptionLink actual="https://github.com/akaizoku/alteryx-boe-fx-rates" displayed="Alteryx BoE Spot Rates Macro" />
+      <Example>
+        <Description />
+        <File />
+      </Example>
+      <WorkflowId value="8f4a2b91-5c3e-4d17-9a8b-2e6f1c3d4a5b" />
+      <Telemetry>
+        <PreviousWorkflowId value="" />
+        <OriginWorkflowId value="8f4a2b91-5c3e-4d17-9a8b-2e6f1c3d4a5b" />
+      </Telemetry>
+      <PlatformWorkflowId value="" />
+    </MetaInfo>
+    <Events>
+      <Enabled value="True" />
+    </Events>
+  </Properties>
+</AlteryxDocument>
