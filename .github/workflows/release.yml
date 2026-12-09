@@ -21,7 +21,7 @@ jobs:
 
       - name: Install PSAYX module
         run: |
-          Install-Module -Name PSAYX -Repository PSGallery -Force -Scope CurrentUser
+          Install-Module -Name PSAYX -Repository PSGallery -Force -Scope CurrentUser -AllowClobber
 
       - name: Build YXI package
         run: |
